@@ -1,3 +1,4 @@
+
 {
   "name": "Ubuntu Cloud PC",
   "build": {
@@ -7,12 +8,6 @@
   "remoteUser": "vscode",
   "overrideCommand": false,
   "forwardPorts": [6080],
-  "portsAttributes": {
-    "6080": {
-      "label": "Ubuntu Desktop",
-      "onAutoForward": "openBrowser"
-    }
-  },
   "hostRequirements": {
     "cpus": 4
   }
