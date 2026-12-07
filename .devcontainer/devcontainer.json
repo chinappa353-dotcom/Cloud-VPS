@@ -1,14 +1,13 @@
 
 {
-  "name": "Cloud PC",
-  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
-  "features": {
-    "ghcr.io/devcontainers/features/desktop-lite:1": {}
+  "name": "Ubuntu Cloud Desktop",
+  "build": {
+    "dockerfile": "Dockerfile"
   },
   "forwardPorts": [6080],
   "portsAttributes": {
     "6080": {
-      "label": "Cloud Desktop",
+      "label": "Ubuntu Desktop",
       "onAutoForward": "openBrowser"
     }
   },
