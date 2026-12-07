@@ -1,9 +1,11 @@
-
 {
-  "name": "Ubuntu Cloud Desktop",
+  "name": "Ubuntu Cloud PC",
   "build": {
-    "dockerfile": "Dockerfile"
+    "dockerfile": "Dockerfile",
+    "context": ".."
   },
+  "remoteUser": "vscode",
+  "overrideCommand": false,
   "forwardPorts": [6080],
   "portsAttributes": {
     "6080": {
